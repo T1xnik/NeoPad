@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=NeoPad
+GenericName=Python & C++ Editor
+Comment=Небольшой редактор в стиле Neovim для Python и C++
+Exec=__NEOPAD_DIR__/neopad.sh
+Path=__NEOPAD_DIR__
+Icon=utilities-text-editor
+Terminal=false
+Categories=Development;IDE;TextEditor;
+StartupNotify=true
+StartupWMClass=neopad
